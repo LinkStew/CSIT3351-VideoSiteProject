@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+
+<html>
+<title>Block Buster Video</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="blockbuster.css">
+
+
+<body style="background-color: #0e3fa9;">
+
+    <div style="background-color: #FFA903">
+        <nav class="navbar">
+
+            <div class="nav-center">
+
+                <div class="nav-links">
+                    <a href="home-page.html">Home</a>
+                    <a href="about-page.html">About</a>
+                </div>
+
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/46/Blockbuster_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+                    alt="Blockbuster Logo">
+
+                <div class="nav-links">
+                    <a href="Genere-page.html">Generes</a>
+                    <a href="a-z-page.html">A-Z</a>
+                </div>  
+
+            </div>
+
+            <div class="account-links">
+                <a href="profile-page.html">Profile</a>
+            </div>
+        </nav>
+    </div>
+
+
+
+  <div class="adminButtonsBox">  
+    <button class="adminButtons" id="btn1"> Add Movie </button>
+    <button class="adminButtons" id="btn2"> Remove Movie </button>
+    <button class="adminButtons" id="btn2"> User Profile </button>
+  </div>
+
+
+    <div id="gridA" class="grid-container">
+        <div>
+            <h1 style="text-align: center;">Add Mosvie</h1>
+        </div>
+        <div class="grid-item-A">
+            <label for="Movie Title"> Enter Movie Title:</label> <br>
+            <input type="text" id="movieAdd">
+        </div>
+        <div class="grid-item-A">    
+            <label for="image-upload">Upload movie poster:</label> <br>
+            <input type="file" id="movImageUpload" name="profile_pic" accept="image/*">
+            <img id="image-preview" src="" alt="Image preview" style="max-width: 300px; display: none;">
+        </div>
+        <div class="grid-item-A">
+            <label for="genre">Select the Genre:</label> <br>
+            <select id="genereDropdown" name="genreDropdown">
+                <option value="NULL">Please Select a Genre</option>
+                <option value="action">Action</option>
+                <option value="adventure">Adventure</option>
+                <option value="animationfamily">Animation/Family</option>
+                <option value="Comedy">Comedy</option>
+                <option value="Drama">Drama</option>
+                <option value="Horror">Horror</option>
+                <option value="mystery">Mystery</option>
+                <option value="romance">Romance</option>
+                <option value="scifi">Sci-Fi</option>
+            </select>
+        </div>
+        <div class="grid-item-A">
+            <label for="image-upload">Enter Summary:</label> <br>
+            <input type="text" id="movSummary">
+        </div>
+        <div class="grid-item-A">
+            <label for="image-upload">Enter Release Year:</label> <br>
+            <input type="text" id="movYear">
+        </div>
+        <div class="grid-item-A">
+            <label for="image-upload">Enter The Director:</label> <br>
+            <input type="text" id="movDirector">
+        </div>
+        <div class="grid-item-A">
+            <label for="image-upload">Enter The Cast: <br> Example: First Last, First Last, First Last</label> <br>
+            <input type="text" id="movCast">
+        </div>
+        <div class="grid-item-A">
+            <label for="image-upload">Enter The Content Rating:</label> <br>
+            <input type="text" id="movRating">
+        </div>
+         <div class="grid-item-A">
+            <label for="image-upload">Enter The Language:</label> <br>
+            <input type="text" id="movLang">
+        </div>    
+         <div class="grid-item-A">
+            <label for="image-upload">Upload the Trailer:</label> <br>
+            <input type="file" id="movVideoUpload" name="profile_pic" accept="Video/*">
+            <video id="video-preview" controls style="max-width: 500px; display: none;"></video>
+        </div>  
+        <div class="grid-item-A">
+            <label for="image-upload">Double Check All Information and Verify it is correct!</label> <br>
+            <label for="addMovChk">Is all information Correct?</label>
+            <input type="checkbox" id="addMovChk"><br>
+            <button type="button" id="addMovBtn">Submit</button>
+        </div>     
+    </div>
+
+    <div id="gridB" class="grid-container">
+        <div class="RmMovHead">
+            <h1>Remove Movie</h1>
+        </div>
+        <div class="grid-item-B">
+            <label for="movies">Select the Movie:</label> <br>
+            <select id="movieDropdown" name="movie-dropdown">
+                <option value="NULL">Please Select a Movie</option>
+                <option value="21">12 Angry Men</option>
+                <option value="9">Alien</option>
+                <option value="37">Back to the Future</option>
+                <option value="17">Bram Stoker's Dracula</option>
+                <option value="7">Casa Blanka</option>
+                <option value="5">Cinema Paradiso</option>
+                <option value="10">Dirty Dancing</option>
+                <option value="27">Fight Club</option>
+                <option value="15">Forest Gump</option>
+            </select>
+        </div>
+        <div class="grid-item-B">
+            <label for="image-upload">Double Check All Information and Verify it is correct!</label> <br>
+            <label for="checkbox">Are you sure you want to delete this Movie?</label>
+            <input type="checkbox" id="deleteMovChk"><br><br>
+            <button id="deleteMovBtn"> Submit </button>
+        </div>     
+    </div>
+
+  <br><br><br>
+
+  <footer>
+    <p>Copyright &copy; Blockbuster</p>
+    <a href="home-page.html">Super secret admin Home link</a>
+    <a href="Admin-Home.html">Super secret admin Admin link</a>
+    <a href="login-page.html">Super secret admin Login link</a>
+  </footer>
+
+  <script src="blockbuster.js"></script>
+</body>
+</html>

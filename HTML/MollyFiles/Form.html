@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+
+<html>
+<title>Block Buster Video</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="blockbuster.css">
+
+
+<body style="background-color: #0e3fa9;">
+
+    <div style="background-color: #FFA903">
+        <nav class="navbar">
+
+            <div class="nav-center">
+
+                <div class="nav-links">
+                    <a href="home-page.html">Home</a>
+                    <a href="about-page.html">About</a>
+                </div>
+
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/46/Blockbuster_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+                    alt="Blockbuster Logo">
+
+                <div class="nav-links">
+                    <a href="Genere-page.html">Generes</a>
+                    <a href="a-z-page.html">A-Z</a>
+                </div>  
+
+            </div>
+
+            <div class="account-links">
+                <a href="profile-page.html">Profile</a>
+            </div>
+        </nav>
+    </div>
+    
+  
+<div class="rentalBox">
+
+    <div class="rentalBoxHead">
+        <h1>Rental Form</h1>
+    </div>
+
+    <div class="rentalRow">
+        <h2>Movie Name:</h2>
+        <h5>Silence of the Lambs</h5>
+    </div>
+
+    <div class="rentalSection">
+        <h2>Rental Timeline:</h2>
+    <div class="rentalOptions">
+        <label><input type="radio" name="timeline" value="3"> 3 days</label>
+        <label><input type="radio" name="timeline" value="6"> 6 days</label>
+        <label><input type="radio" name="timeline" value="9"> 9 days</label>
+    </div>
+        <p>*Fee Notice: If movie is not returned by the end of specified timeline, a 1 dollar charge will be added each day.</p>
+    </div>
+
+    <div class="rentalSection">
+        <h2>Rent System:</h2>
+    <div class="rentalOptions">
+        <label><input type="radio" name="rentSystem" value="yes"> Yes</label>
+        <label><input type="radio" name="rentSystem" value="no"> No</label>
+    </div>
+        <p>*Fee Notice: If system is not returned by the end of specified timeline, a 1 dollar charge will be added each day.</p>
+    </div>
+
+    <div class="rentalSection">
+        <h2>Information:</h2>
+
+       <div class="customerInfo">
+            <label for="first">First Name:</label>
+            <input type="text" id="first" name="first">
+
+            <label for="last">Last Name:</label>
+            <input type="text" id="last" name="last">
+
+            <label for="street1">Street 1:</label>
+            <input type="text" id="street1" name="street1">
+
+            <label for="street2">Street 2:</label>
+            <input type="text" id="street2" name="street2">
+
+            <label for="city">City:</label>
+            <input type="text" id="city" name="city">
+
+            <label for="state">State:</label>
+            <input type="text" id="state" name="state">
+
+            <label for="zip">Zip:</label>
+            <input type="text" id="zip" name="zip">
+        </div>
+    </div>
+
+    <div class="rentalSection">
+    <h2>Payment Information:</h2>
+
+    <div class="paymentInfo">
+
+        <label>
+            Cardholder Name:
+            <input type="text" name="cardName" placeholder="Full Name">
+        </label>
+
+        <label>
+            Card Number:
+            <input type="text" name="cardNumber" placeholder="0000 0000 0000 0000">
+        </label>
+
+        <label>
+            Expiration Date:
+            <input type="month" name="expiration">
+        </label>
+
+        <label>
+            CVV:
+            <input type="password" name="cvv" placeholder="123" maxlength="4">
+        </label>
+
+    </div>
+</div>
+
+<div class="rentalSubmit">
+    <button type="submit">Submit Rental</button>
+</div>
+</div>
+
+
+
+<br><br><br>
+
+<footer>
+  <p>Copyright &copy; Blockbuster</p>
+  <a href="home-page.html">Super secret admin Home link</a>
+  <a href="Admin-Home.html">Super secret admin Admin link</a>
+  <a href="login-page.html">Super secret admin Login link</a>
+</footer>
+
+<script src="blockbuster.js"></script>
+</body>
+</html>
