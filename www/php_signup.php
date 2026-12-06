@@ -21,8 +21,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $error = "Please enter a valid email address.";
     } elseif (strlen($email) > 50) {
         $error = "Email must be 50 characters or fewer.";
-    } elseif (strlen($password) < 1) {
-        $error = "Password must be at least 1 character.";
+    } elseif (strlen($password) < 8) {
+        $error = "Password must be at least 8 characters.";
     } elseif ($password !== $confirm) {
         $error = "Passwords do not match.";
     } else {
