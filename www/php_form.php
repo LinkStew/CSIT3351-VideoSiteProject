@@ -54,7 +54,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $stmt->bind_param("iiss", $userID, $movieID, $now, $returnDate);
             $stmt->execute();
 
-            $_SESSION['flash'] = "Rental successful: return date "
+            $_SESSION['flash'] = "Reserve successful: return date "
                                . date('F j, Y g:i A', strtotime($returnDate));
             header("Location: php_home.php");
             exit;
@@ -70,7 +70,7 @@ require "php_navbar.php"
 <form method="post">
 
     <div class="rentalBoxHead">
-        <h1>Rental Form</h1>
+        <h1>Reservation Form</h1>
     </div>
 
     <?php if ($error): ?>
@@ -79,7 +79,7 @@ require "php_navbar.php"
 
     <div class="rentalRow">
         <h2>Movie Name:</h2>
-        <p><?= htmlspecialchars($movie['title']) ?></p>
+        <p class="rentalTitle"><?= htmlspecialchars($movie['title']) ?></p>
     </div>
 
     <div class="rentalSection">
@@ -91,11 +91,11 @@ require "php_navbar.php"
     </div>
         <p>*Fee Notice: If movie is not returned by the end of specified timeline, a 1 dollar charge will be added each day.</p>
     </div>
-    </div>
+    
 
 <div class="rentalSubmit">
-    <button type="submit">Submit Rental</button>
-</div>
+    <button type="submit">Submit Reservation</button>
+</div></div>
 </form>
 </div>
 

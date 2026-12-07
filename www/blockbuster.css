@@ -1,0 +1,652 @@
+@font-face {
+    font-family: "ITC Machine Bold";
+    src: url("https://db.onlinewebfonts.com/t/a7134cdd83876d9776f7aa08e5411e10.eot");
+    src: url("https://db.onlinewebfonts.com/t/a7134cdd83876d9776f7aa08e5411e10.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/a7134cdd83876d9776f7aa08e5411e10.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/a7134cdd83876d9776f7aa08e5411e10.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/a7134cdd83876d9776f7aa08e5411e10.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/a7134cdd83876d9776f7aa08e5411e10.svg#ITC Machine Bold")format("svg");
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+/*Navigation Bar  ====================================================*/
+
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 10px 20px;
+    background-color: #ffa903;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    min-height:100px;
+  }
+
+  .nav-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .nav-center img {
+    width: 175px; 
+    display: block;
+  }
+
+  .account-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: auto;
+  }
+
+  .nav-links a, .account-links a {
+    color: #333;
+    font-size: 40px;
+    text-decoration: none;
+  }
+
+  .nav-links a:hover, .account-links a:hover {
+    background-color: #0e3fa9;
+    color: #ffa903;
+    border-radius: 5px;
+    padding: 5px;
+  }
+
+
+/* Footer ====================================================*/
+
+  footer {
+  display:grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: auto;
+  left: 0;
+  width: 100%;
+  color: #FFA903;
+  font-family: "ITC Machine Bold";
+  font-size: 25px;
+}
+
+/*Main Background  ====================================================*/
+  body {
+    background: 
+        radial-gradient(
+            circle, 
+            #0e3fa94d 20%,
+            rgba(0,0,0,0.65) 75%,
+            rgba(0,0,0,0.95) 100%
+        );
+  }
+
+/*HomePages/Generes/A-z  ====================================================*/
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 250px);
+    gap: 50px;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+  .all-movies-heading {
+    grid-column: 1 / span 5;
+    font-family: "ITC Machine Bold";
+    font-size: 50px;
+    color: #ffa903;
+    text-align: center;
+  }
+
+  .all-movies-heading p {
+    color: white;
+    color: #ffa903;
+  }
+
+  .single-movie {
+    display:grid;
+    grid-template-columns: auto;
+    padding-bottom: 150px;
+    padding-top: 25px;
+    
+  }
+
+  .movie-details {
+    display:none;
+    font-family: Open Sans;
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .glow-box {
+    transition: transform 1.3s ease, box-shadow 1.3s ease;
+  }
+
+  .glow-box:hover {
+    display: grid;
+    grid-template-rows: 345px auto auto;
+    justify-content: center;
+    padding: 25px;
+    border-radius: 8px;
+    transition: transform 1.3s ease, box-shadow 1.3s ease;
+    background-color: #FFA903;
+    transform: scale(1.2);
+    box-shadow: 0 0 20px 5px rgb(255, 252, 88);
+  }
+
+  .glow-box:hover .movie-details {
+    display:block; 
+  }
+
+
+    .page-picker {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px; 
+    margin: 20px 0;
+    font-family: Arial, Open Sans;
+  }
+
+  .page-picker a {
+    color:#FFA903;
+    text-decoration: none;
+    padding: 8px 16px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    font-size: 25px;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .page-picker a:hover:not(.active) {
+    background-color: #f5f5f5;
+    border-color: #cccccc;
+    color: #0070f3;
+  }
+
+  .page-picker a.active {
+    background-color: #0e3fa9;
+    border-color: #0e3fa9;
+    color: #FFA903;
+    cursor: default;
+  }
+
+  .page-btn {
+    font-weight: bold;
+    background-color: #0e3fa9;
+  }
+
+
+  .genereaz-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    gap:15px;
+    margin-top: 20px;
+  }
+
+  .genereaz-nav a{
+    color:#FFA903;
+    text-decoration: none;
+    border: 3px solid #FFA903;
+    padding: 5px;
+    border-radius: 5px;;
+  }
+
+  .genereaz-nav a:hover{
+    background-color:#FFA903;
+    color: #0e3fa9;
+  }
+
+/* About Us  ====================================================*/
+
+ .aboutus {
+    display: grid;
+    grid-template-rows: auto;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    background-color: #FFA903;
+    margin: 75px 200px;
+    text-align: center;
+    padding: 15px 75px 15px 75px;
+ }
+
+ .aboutus h1 {
+    font-family: "ITC Machine Bold";
+    font-size: 100px;
+    color: #0e3fa9;
+ }
+
+ .aboutus h3 {
+    font-family: "ITC Machine Bold";
+    font-size: 45px;
+    color: #0e3fa9;
+ }
+
+ .aboutus p {
+    font-family: "Open Sans";
+    font-size: 25px;
+ }
+
+
+
+/* Login Page ====================================================*/
+
+.loginBG {
+    background-image:
+        radial-gradient(
+            circle,
+            rgba(0,0,0,0.35) 20%,
+            rgba(0,0,0,0.65) 50%,
+            rgba(0,0,0,0.95) 100%
+        ),
+        url(https://www.htmart.com/cdn/shop/products/blockbuster_charcoal_pr__80855_69ebb988-0ebc-40c2-a47d-68d8063eb9e4.jpg?v=1677448152&width=1100);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.login-parent {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    padding: 30px;
+    margin: 50px auto;
+    width: min(90vw, 625px);
+    border-radius: 10px;
+    background-color: #FFA903;
+}
+
+.login-box form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.login-box label {
+    font-size: 30px;
+    text-align: left;
+}
+
+.login-box input {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 25px;
+    text-align: center;
+    padding: 5px;
+}
+
+.login-box button {
+    font-size: 25px;
+    margin-top: 20px;
+    justify-self: center;
+}
+
+.login-box a {
+    font-size: 25px;
+    color: #0e3fa9;
+    text-align: center;
+}
+
+
+  /*Sign-Up Page  ==================================================== */
+
+  .SU-Heading h1 {
+    grid-column: 1 / span 3;
+    font-family: "ITC Machine Bold";
+    text-align: center;
+    font-size: 45px;;
+  }
+    .SU-Heading h3 {
+    grid-column: 1 / span 3;
+    font-family: Open Sans;
+    text-align: center;
+    font-size: 25px;
+  }
+
+
+/* Movie Page  ====================================================*/
+
+ .trailer {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 8px; 
+    margin: 20px 0;
+ }
+
+ .trailer h1 {
+    font-family: "ITC Machine Bold";
+    color: #FFA903;
+    font-size: 75px;
+    text-align: center;
+ }
+ .trailer p {
+    color: #FFA903;
+    text-align: center;
+    font-size: 25px;
+ }
+
+
+.summary {
+    display: grid;
+    width: min(90%, 1200px);
+    margin: 0 auto;
+    background-color: #FFA903;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+ .summaryBody{
+  font-size: 25px;
+ }
+ .summaryHeader {
+    color: #0e3fa9;
+    font-size: 35px;
+ }
+
+.summary hr {
+    height: 5px;
+    background-color: #0e3fa9;
+    width: 100%;
+    margin-left: 0;
+}
+
+ .summary button {
+    background-color:#0e3fa9;
+    border-color: #FFA903;
+    border-radius: 12px;
+    color:#FFA903;
+    padding: 7px;
+    width: 200px;
+    justify-self: center;
+    font-size: 25px;
+ }
+
+  #rentBtn {
+    display: block;
+    background-color: #0e3fa9;
+    border: 2px solid #FFA903;
+    border-radius: 12px;
+    color: #FFA903;
+    padding: 7px;
+    width: 200px;
+    margin: 0 auto;
+    font-size: 25px;
+    text-decoration: none;
+    text-align: center;
+}
+
+/* Admin Home Page ====================================================*/
+
+.adminButtonsBox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:50px;
+    margin-top: 50px;
+    
+}
+
+.adminButtons {
+  font-size: 35px;
+}
+
+.hiddenAdminGrid {
+  display: none;
+  
+}
+
+.grid-container {
+  display: none; 
+  margin: 20px 500px 20px 500px;
+  gap: 15px;
+  background-color: #FFA903;
+}
+
+#gridA {
+  grid-template-columns: auto;
+}
+
+.grid-item-A {
+  padding: 20px;
+  border-bottom: 2px solid #333;
+  text-align: center;
+  font-weight: bold;
+}
+
+#gridB {
+  grid-template-columns: auto;
+}
+
+.RmMovHead {
+  font-size: large;
+  text-align: center;
+}
+
+.grid-item-B {
+  padding: 20px;
+  border-bottom: 2px solid #333;
+  text-align: center;
+  font-weight: bold;
+}
+
+
+
+/* Rental Page   ====================================================*/
+
+.rentalBox {
+    display: grid;
+    grid-template-columns: 1fr;
+    background-color: #FFA903;
+    width: min(90%, 1100px);
+    margin: 50px auto 15px;
+    padding: clamp(15px, 4vw, 50px);
+    gap: 15px;
+}
+.rentalBox h2, h5{
+  font-size: 30px;
+}
+
+.rentalBoxHead {
+    font-family: "ITC Machine Bold";
+    text-align: center;
+    grid-column: 1 / span 2;
+    font-size: 25px;
+}
+
+.rentalRow {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-column: 1 / span 2;
+    align-items: center;
+    font-family: Open Sans;
+}
+
+.rentalTitle{
+  font-size: 25px;
+}
+
+.rentalSection {
+    grid-column: 1 / span 3;
+}
+
+.rentalOptions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    font-size: 25px;
+    font-family: Open Sans;
+}
+
+.rentalOptions input[type="radio"] {
+  transform: scale(2);
+  margin-right: 10px;
+}
+
+.customerInfo {
+    display: grid;
+    grid-template-columns: 300px 2fr;
+    gap: 10px 20px;
+    grid-column: 1 / span 2;
+    font-size: 30px;
+    padding: 20px 30px;
+    align-items: center;
+    font-family: Open Sans;
+}
+
+.customerInfo label {
+    grid-column: 1;
+    font-family: Open Sans;
+
+}
+
+.customerInfo input {
+    grid-column: 2;
+    width: 75%;
+    box-sizing: border-box;
+    font-size: 15px;
+    padding: 8px;
+
+}
+.paymentInfo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.paymentInfo label {
+    display: flex;
+    flex-direction: column;
+    font-family: Open Sans;
+    gap: 5px;
+    font-size: 25px;
+}
+
+.paymentInfo input {
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.rentalSubmit {
+    grid-column: 1 / span 2;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.rentalSubmit button {
+    background-color:#0e3fa9;
+    color: #FFA903;
+    font-family: "ITC Machine Bold";
+    font-size: 30px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.rentalSubmit button:hover {
+    background-color: #333;
+}
+
+/* Profile  ====================================================*/
+
+.profileGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column: 1 /span 2;;
+    background-color: #FFA903;
+    width: min(90%, 1500px);
+    margin: 50px auto 15px;
+    padding: clamp(15px, 4vw, 50px);
+    gap: 15px;
+}
+
+.profileGridHead {
+  font-family: "ITC Machine Bold";
+  font-size: 30px;
+  text-align: center;
+  grid-column: 1 / span 2;
+}
+
+.profileGridLabel {
+  font-size: 40px;
+}
+
+.profileGridInfo {
+  grid-column: 2 / span 1;
+  font-size: 40px;
+}
+
+.rentalGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-column: 1 / -1;
+    gap: 15px;
+    text-align: center;
+    width: 100%;
+}
+
+.rentalGridHead {
+    font-family: "ITC Machine Bold";
+    font-size: 20px;
+    text-align: center;
+    border-bottom: 3px solid #0e3fa9;
+}
+
+.rentalGridLabel {
+    font-size: 25px;
+    text-align: center;
+}
+
+/* General  ====================================================*/
+
+
+video {
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+}
+  button {
+    background-color:#0e3fa9;
+    border-color: #FFA903;
+    border-radius: 12px;
+    color:#FFA903;
+    padding: 7px;
+  }
+  p {
+    font-family: Open Sans;
+  }

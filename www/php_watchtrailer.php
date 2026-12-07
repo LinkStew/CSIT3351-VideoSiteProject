@@ -46,8 +46,8 @@ $rentMessage = ""; // temp message
         <p class="summaryHeader"><strong>Cast</strong></p>
         <p class="summaryBody"> <?= htmlspecialchars($movie['movieCast']) ?> </p>    
         <hr>
-        <a href="php_form.php?id=<?= (int)$movie['movieID'] ?>">
-            <button id="rentBtn">Rent Movie</button>
+        <a href="php_form.php?id=<?= (int)$movie['movieID'] ?>" id="rentBtn">
+            Reserve Movie
         </a>
 
     </div>

@@ -23,11 +23,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $error = "Email must be 50 characters or fewer.";
     } elseif (strlen($password) < 8) {
         $error = "Password must be at least 8 characters.";
+    } elseif (!preg_match('/[A-Z]/', $password)) {
+        $error = "Password must contain at least one uppercase letter.";
+    } elseif (!preg_match('/[a-z]/', $password)) {
+        $error = "Password must contain at least one lowercase letter.";
     } elseif ($password !== $confirm) {
         $error = "Passwords do not match.";
     } else {
         // Is the email already used?
-        $stmt = $conn->prepare("SELECT userID FROM User WHERE userEmail = ?");
+        $stmt = $conn->prepare("SELECT userID FROM Users WHERE userEmail = ?");
         $stmt->bind_param("s", $email);
         $stmt->execute();
 
@@ -37,7 +41,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $hash = password_hash($password, PASSWORD_DEFAULT);
 
             $stmt = $conn->prepare(
-                "INSERT INTO User (firstName, lastName, userEmail, userPass, userAddress, userPhoneNum)
+                "INSERT INTO Users (firstName, lastName, userEmail, userPass, userAddress, userPhoneNum)
                  VALUES (?, ?, ?, ?, ?, ?)"
             );
             $stmt->bind_param("ssssss", $firstName, $lastName, $email, $hash, $address, $phone);

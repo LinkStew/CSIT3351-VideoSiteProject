@@ -9,7 +9,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $email    = trim($_POST['email']);
     $password = $_POST['password'];
 
-    $stmt = $conn->prepare("SELECT userID, firstName, lastName, userPass, adminID FROM User WHERE userEmail = ?");
+    $stmt = $conn->prepare("SELECT userID, firstName, lastName, userPass, adminID FROM Users WHERE userEmail = ?");
     $stmt->bind_param("s", $email);
     $stmt->execute();
     $user = $stmt->get_result()->fetch_assoc();
@@ -20,6 +20,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $_SESSION['firstName'] = $user['firstName'];
         $_SESSION['lastName']  = $user['lastName'];
         $_SESSION['email']     = $email;
+        $_SESSION['isAdmin'] = $user['adminID'] !== null;
 
         header("Location: php_home.php");
         exit;
@@ -36,7 +37,10 @@ require "php_navbar.php"
     <div class="login-parent">
         <div class="login-box">
             <form method="post">
-            
+            <div class="SU-Heading">
+                    <h1>Welcome to BlockBuster!</h1>
+                    <h3>Please enter your login information to start browsing:</h3>
+                </div>
             <?php if (isset($_SESSION['flash'])): ?>
             <p style="color:black"><?= htmlspecialchars($_SESSION['flash']) ?></p>
             <?php unset($_SESSION['flash']); ?>
