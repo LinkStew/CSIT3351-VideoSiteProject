@@ -1,16 +1,19 @@
+```sql
 INSERT INTO Users (userID, firstName, lastName, userEmail, userPass, userAddress, userPhoneNum, adminID)
 VALUES
 (1, 'Example', 'Example', 'Example@Example.com', '$2y$10$4xZGCwWRen.i3LfHwz6wr.7zyMxs/HMi3T8fvWiZ3r2rIvAXIA.di', '1234 street', '1111111111', NULL),
 (2, 'Admin', 'Admin', 'admin@admin.com', '$2y$10$KE0W76So71nxyuU4xuzj3.LKWErZZzYcodd9W8e2o3GT6mUe2oxZO', '1234 admin street', '2222222222', 2);
+```
 
 Creates:
--Normal user:
---email: Example@Example.com
---password: Password
--Admin:
---email: admin@admin.com
---password: Password
+- Normal user:
+  - email: Example@Example.com
+  - password: Password
+- Admin:
+  - email: admin@admin.com
+  - password: Password
 
+```sql
 INSERT INTO Movie
   (title, movieImg, genre, summary, releaseYear, director, movieCast, contentRating, movieTime, language, trailer, userRating)
 VALUES
@@ -168,3 +171,4 @@ Linda Fiorentino', 'PG-13', '1h 38min', 'English', 'trailers/trailers-49.mp4', N
 ('Da Hip Hop Witch', 'images/images-50.png', 'Comedy', '5 white kids get lost in the hood looking for da hip hop witch, a year later their footage was found.', 2000, 'Dale Resteghini', 'Stacii Jae Johnson,
 Dale Resteghini,
 Mia Tyler', 'R', '1h 30min', 'English', 'trailers/trailers-50.mp4', NULL);
+```
