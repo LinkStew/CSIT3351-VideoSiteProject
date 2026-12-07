@@ -1,3 +1,4 @@
+```sql
 CREATE TABLE Users (
   userID     INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
   firstName    VARCHAR(50),
@@ -36,3 +37,4 @@ CREATE TABLE Rental (
   FOREIGN KEY (userID) REFERENCES User(userID),
   FOREIGN KEY (movieID) REFERENCES Movie(movieID)
 );
+```
