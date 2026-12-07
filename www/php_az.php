@@ -54,9 +54,9 @@ require "php_navbar.php"
     <?php foreach ($movies as $movie): ?>
       <div class="glow-box single-movie">
         <div>
-          <img src="<?= htmlspecialchars($movie['movieImg']) ?>"
+          <img src="<?= htmlspecialchars($movie['movieImg'] ?? 'NO IMAGE AVAILABLE') ?>"
                alt="<?= htmlspecialchars($movie['title']) ?>"
-               style="width:230px; height:345px">
+               style="width:230px; height:345px; font-size:40px; color: #FFA903;">
         </div>
         <div class="movie-details">
           <h3><?= htmlspecialchars($movie['title']) ?></h3>
